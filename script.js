@@ -1,9 +1,7 @@
-let contagem = " ";
-
-for (i = 10; i <= i; i = i - 1) {
-
-    contagem = `${contagem} ${i}`;
-
+let soma = 0;
+let i = 1;
+while (i <= 10) {
+    soma = soma + i
+    alert (soma);
+    i = i + 1
 }
-
-alert(contagem);
