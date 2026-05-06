@@ -1,4 +1,4 @@
-let contagem = "";
+let contagem = " ";
 
 for (i = 10; i <= i; i = i - 1) {
 
